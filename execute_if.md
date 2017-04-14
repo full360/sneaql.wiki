@@ -1,6 +1,6 @@
 #### Command: EXECUTE_IF
 
-**description: **
+**description:**
 
 execute a SQL statement if condition is true
 
