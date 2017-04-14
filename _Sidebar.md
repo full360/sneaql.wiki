@@ -14,3 +14,5 @@
 [[Expressions]]
 
 [[Tutorials]]
+
+[[Extending SneaQL]]
