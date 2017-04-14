@@ -1,6 +1,6 @@
 [[Home]]
 
-**Command Tags**
+[[Command Tags]]
 * [[assign]]
 * [[assign_result]]
 * [[execute]]
