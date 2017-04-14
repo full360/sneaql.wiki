@@ -1,4 +1,4 @@
-[[Command Tags]]
+*Command Tag Documentation*
 * [[assign]]
 * [[assign_result]]
 * [[execute]]
