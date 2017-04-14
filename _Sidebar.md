@@ -15,7 +15,7 @@
 
 [[Transforms]]
 
-* Configuration files:
+* Configuration
 
   * [[sneaql.json]]
   * [[sneaql.env]]
