@@ -25,5 +25,5 @@ SneaQL enables you with the following capabilities:
 
 #### Command Tags
 
-* Tags are enclosed by /*- and -*/ 
+* Tags are enclosed by /\*- and -\*/ 
 * Command is always lowercase and must follow the left tag without spaces **/*-command** parameter-*/
