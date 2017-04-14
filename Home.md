@@ -4,6 +4,6 @@
 
 #### Origins
 
-Full 360 has been building data warehouses in AWS since 2007. At first we used Talend for data integration. Talend is a great tool, especially for the price of free, but we always ended up running into the limitations of Talend (and other UI based tools). 
+Full 360 has been building data warehouses in AWS since 2007. At first we used flow based ETL tools for data integration,  but we always ended up running into the limitations in both the functionality and the devops friendliness.
 
-From Talend we moved on to building data ingestion processes with ruby, and eventually jruby (because of easy JDBC driver support) running in Docker containers. SneaQL is the distillation of our best practices using jruby and templatized SQL.
+We soon moved on to building data ingestion processes with ruby, and eventually jruby (because of easy JDBC driver support) running in Docker containers. SneaQL is the distillation of our best practices using jruby and templatized SQL.
