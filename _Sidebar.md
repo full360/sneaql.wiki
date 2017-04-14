@@ -13,6 +13,13 @@
 
 [[Variables and Expressions]]
 
+[[Transforms]]
+
+* Configuration files:
+
+  * [[sneaql.json]]
+  * [[sneaql.env]]
+
 [[Tutorials]]
 
 [[Extending SneaQL]]
