@@ -1,7 +1,7 @@
 [[Command Tags]]
-* [[execute]]
 * [[assign]]
 * [[assign_result]]
+* [[execute]]
 * [[execute_if]]
 * [[test]]
 * [[exit_if]]
