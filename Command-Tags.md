@@ -1,1 +1,0 @@
-The command tags below are available in the latest distribution of SneaQL. You can create your own command tags by creating a jruby gem with instructions here.
