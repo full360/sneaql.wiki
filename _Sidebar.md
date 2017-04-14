@@ -8,4 +8,3 @@
 * [[exit_step_if]]
 * [[recordset]]
 * [[iterate]]
-* [[rs_from_local_dir]]
