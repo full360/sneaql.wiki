@@ -1,5 +1,7 @@
 [[Home]]
 
+[[FAQ]]
+
 [[Command Tags]]
 * [[assign]]
 * [[assign_result]]
