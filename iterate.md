@@ -16,6 +16,7 @@ iterates through every record of a named recordset that has been stored in memor
 * recordset will be iterated
 * query will be executed once for every record in the set
 * references to record values will be evaluated before query is executed
+* stores (and overwrites) 'last_statement_rows_affected' variable, but this behavior may be inconsistent when running multiple SQL statements
 
 **examples:**
 
