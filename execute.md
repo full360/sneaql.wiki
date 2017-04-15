@@ -2,7 +2,7 @@
 
 **description:**
 
-execute a SQL statement following the tag.
+execute a SQL statement(s) following the tag.
 
 **parameters:**
 
@@ -10,7 +10,7 @@ execute a SQL statement following the tag.
 
 **behavior:**
 
-* every sql_execute stores (and overwrites) 'last_statement_rows_affected' variable
+* every execute stores (and overwrites) 'last_statement_rows_affected' variable, but this behavior may be inconsistent when running multiple SQL statements
 
 **examples:**
 
