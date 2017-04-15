@@ -26,6 +26,6 @@
 
 [[Command Line Interface]]
 
-[[Docker container]]
+[[Docker Container]]
 
 [[Extending SneaQL]]
