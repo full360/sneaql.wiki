@@ -6,7 +6,7 @@ SneaQL commands are embedded in special comment tags in the format
 /*-sneaql_command param1 param2-*/
 ```
 
-These commands are associated with the SQL statement that immediately follows the tag.  SneaQL command tags appear as comments and are ingnored by the RDBMS.
+These commands are associated with the SQL statement(s) that follows the tag.  SneaQL command tags appear as comments and are ignored by the RDBMS.
 
 SneaQL enables you with the following capabilities:
 
@@ -27,3 +27,13 @@ SneaQL enables you with the following capabilities:
 
 * Tags are enclosed by /\*- and -\*/ 
 * Command is always lowercase and must follow the left tag without spaces **/*-command** parameter-*/
+
+#### Multiple SQL Statements
+
+Some command tags allow for multiple SQL statements to follow:
+
+* [[execute]]
+* [[execute_if]]
+* [[iterate]]
+
+Note that the last_statement_rows_affected variable will be set based upon the last statement.
