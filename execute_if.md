@@ -13,7 +13,7 @@ execute a SQL statement if condition is true
 **behavior:**
 
 * evaluates provided condition.  if condition is true, SQL statement is executed
-* stores (and overwrites) 'last_statement_rows_affected' variable
+* stores (and overwrites) 'last_statement_rows_affected' variable, but this behavior may be inconsistent when running multiple SQL statements
 
 **examples:**
 
