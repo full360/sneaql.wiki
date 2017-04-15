@@ -24,4 +24,8 @@
 
 [[Tutorials]]
 
+[[Command Line Interface]]
+
+[[Docker container]]
+
 [[Extending SneaQL]]
