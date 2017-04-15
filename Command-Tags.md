@@ -17,7 +17,7 @@ SneaQL enables you with the following capabilities:
 
 #### Command Usage
 
-1. Every SQL statement **must** be preceded by a sneaql command tag.
+1. Every SQL statement **must** be preceded by a SneaQL command tag, except when using one of the tags that supports multiple statements.
 1. Command tags are comments from a SQL perspective... and can be used along side other comments and even hints!
 1. A command tag governs everything following it until the next command tag is reached.
 1. Some tags are not associated with SQL statements (such as exit_if).
