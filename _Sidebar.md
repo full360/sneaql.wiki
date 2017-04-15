@@ -26,6 +26,12 @@
 
 [[Command Line Interface]]
 
+* Command Reference
+
+  * [[exec]]
+  * [[dryrun]]
+  * [[containerize]]
+
 [[Docker Container]]
 
 [[Extending SneaQL]]
