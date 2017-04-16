@@ -38,4 +38,6 @@
 
 [[Docker Container]]
 
+[[Security]]
+
 [[Extending SneaQL]]
