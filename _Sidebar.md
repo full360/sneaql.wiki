@@ -2,6 +2,10 @@
 
 [[FAQ]]
 
+[[Tutorials]]
+
+[[Installation]]
+
 [[Command Tags]]
 * [[assign]]
 * [[assign_result]]
@@ -22,8 +26,6 @@
   * [[sneaql.json]]
   * [[sneaql.env]]
 
-[[Tutorials]]
-
 [[Command Line Interface]]
 
 * Command Reference
@@ -31,6 +33,8 @@
   * [[exec]]
   * [[dryrun]]
   * [[containerize]]
+
+[[Environment Variables]]
 
 [[Docker Container]]
 
