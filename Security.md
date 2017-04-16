@@ -9,7 +9,9 @@ Below are a few aspects of SneaQL which are important to consider with regards t
 
 The default behavior of SneaQL is to accept database passwords as [[Environment Variables]] passed into the process at run time. When running SneaQL locally, you can store these secrets in a [[sneaql.env]] file (which should never be checked into source control). 
 
-[[sneaql.env]] works great for local development, but storing plain text passwords in a production environment is not a good practices.  If you don't already have a secrets management tool or platform, and you are running SneaQL in AWS, we suggest using the full360/sneaql [[Docker Image]], as it has integrated support for secrets management by way of the open source biscuit utility.  Biscuit creates an easy to use abstraction for the Amazon KMS service, which allows you to store an encrypted copy of the keys in a http store (such as Amazon S3) then decrypt the keys at the time of container start up.
+[[sneaql.env]] works great for local development, but storing plain text passwords in a production environment is not a good practice.  If you don't already have a secrets management tool or platform, and you are running SneaQL in AWS, we suggest using the full360/sneaql [[Docker Image]], as it has integrated support for secrets management by way of the open source biscuit utility.  Biscuit creates an easy to use abstraction for the Amazon KMS service, which allows you to store an encrypted copy of the keys in a http store (such as Amazon S3) then decrypt the keys at the time of container start up. The secrets file created by biscuit is useless unless you have access to KMS for decryption. Access to KMS can be restricted to the necessary AWS resources and users.
+
+Biscuit will also work in a non-AWS version environment, but it will rely upon AWS credentials and access to the API for decryption.
 
 ##### Environment Variables
 
