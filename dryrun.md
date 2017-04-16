@@ -1,4 +1,5 @@
-```Usage:
+```
+Usage:
   sneaql dryrun PATH_TO_TRANFORM_ROOT
 
 Options:
