@@ -2,6 +2,15 @@
 
 ### Sneaking Interactivity into Static SQL Statements
 
+#### Purpose
+
+To enable conditional functionality in otherwise static SQL scripts in order to facilitate the following:
+
+* Automated SQL testing
+* Data integrity testing in production
+* Idempotent preconditions in SQL scripts
+* Simple parameterization
+
 #### Origins
 
 Full 360 has been building data warehouses in AWS since 2007. At first we used flow based ETL tools for data integration,  but we always ended up running into the limitations of functionality and cloud/devops friendliness.
