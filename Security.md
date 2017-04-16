@@ -27,7 +27,7 @@ With it being possible to pass parameters into SneaQL by way of [[Environment Va
 
 By default, SneaQL has a simple regular expression based filter that is applied to the [[Environment Variables]] at the time they are parsed. This filter will prevent you from using any variables with values containing ; ' or other basic SQL statements such as `drop user dbadmin`. The filter will raise an error that will exit the transform if any funny business is passed in.
 
-If you have a public facing application where you are collecting parameters from users before passing them into a SneaQL transform (by way of [[Environment Variables]]) you should create your own validations at the time of parameter collection in order to insure that malicious SQL is not being passed in. In a situation like this you should **not** rely on the regular expression based filter that is integrated into SneaQL.
+If you have an application where you are collecting parameters from users before passing them into a SneaQL transform (by way of [[Environment Variables]]), you should create your own validations at the time of parameter collection in order to insure that malicious SQL is not being passed in. In a public facing application you should **not** rely on the regular expression based filter that is integrated into SneaQL.
 
 ##### SneaQL Extensions
 
