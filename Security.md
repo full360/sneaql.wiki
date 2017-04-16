@@ -1,5 +1,3 @@
-#### Security
-
 Below are a few aspects of SneaQL which are important to consider with regards to security:
 
 * Secrets management (passwords, etc)
