@@ -10,3 +10,10 @@ Commands:
   sneaql exec PATH_TO_TRANFORM_ROOT                        # run sneaql, defa...
   sneaql help [COMMAND]                                    # Describe availab...
 ```
+
+navigate to the directory containing a SneaQL transform, then run the sneaql command:
+
+```
+cd /path/to/my/transform
+sneaql exec .
+```
