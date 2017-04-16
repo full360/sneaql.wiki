@@ -23,6 +23,8 @@
 
 [[Transforms]]
 
+[[Recordsets]]
+
 * Configuration
 
   * [[sneaql.json]]
