@@ -44,4 +44,6 @@
 
 [[Security]]
 
+* [[Secrets Management]]
+
 [[Extending SneaQL]]
