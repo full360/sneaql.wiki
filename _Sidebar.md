@@ -4,8 +4,6 @@
 
 [[Tutorials and Use Cases]]
 
-* [[DDL Management]]
-
 [[Installation]]
 
 [[JDBC Drivers]]
