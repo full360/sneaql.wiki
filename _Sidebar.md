@@ -2,7 +2,9 @@
 
 [[FAQ]]
 
-[[Tutorials]]
+[[Tutorials and Use Cases]]
+
+* [[DDL Management]]
 
 [[Installation]]
 
