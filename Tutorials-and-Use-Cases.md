@@ -1,1 +1,1 @@
-* [[DDL Management]]
+* [[DDL Management]] - Manage DDL versioning scripts.
