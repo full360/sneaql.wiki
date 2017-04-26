@@ -69,3 +69,15 @@ This is the third and final file 'sneaql.json' that SneaQL needs:
 
 ]
 ```
+
+since we kept it simple for this demo and have created only one single sql file which is demo.sql, so there is only one entry...we can add more and so on
+The purpose of this file is to accomplish batch processing and also in the specific order that we wish.If we have say 2 more files demo2.sql and demo3.sql and we wish to run demo.sql first , then demo2.sql and then demo3.sql
+We will simply add these entries in sneaql.json :
+```
+{"step_number" : 1, "step_file" : "demo.sql" }
+"step_number" :  2, "step_file" : "demo2.sql" }
+"step_number" :  3, "step_file" : "demo3.sql" }
+```
+
+So, now we know about all the three files in folder  'Sneaql-Demo'
+so ,  let's execute our code.
