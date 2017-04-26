@@ -82,3 +82,8 @@ We will simply add these entries in sneaql.json :
 So, now we know about all the three files in folder  'Sneaql-Demo'
 so ,  let's execute our code.
 <img src="https://raw.githubusercontent.com/full360/sneaql/master/Images/exec-sneaql-demo.png" alt="PL/SQL Table" width="900">
+
+I am running SneaQL from the current folder , so I would just type dot.
+You can always run SneaQL from anywhere and specify the path for your files as well.
+
+Let's check the data we needed.
