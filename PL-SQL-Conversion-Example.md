@@ -22,3 +22,12 @@ There are two  SQL query in this stored procedure which Redshift can just run in
 Let me walk you through how SneaQL will overcome this limitation with 2 simple instruction tags.And this is not a tested stored procedure .The focus here is not about PL SQL syntax but how SneaQL executes the procedural code in Redshift. 
 
 Lets copy these two sql queries into a file ,say demo.sql in a folder say 'Sneaql-Demo'
+```
+/*-recordset rs-*/
+  SELECT id,first_name ,last_name ,case when good_tipper = true then 'true' else 'false$
+      FROM beer.demo_user where zip_code like '7%';
+
+/*-iterate rs include good_tipper = true -*/
+insert into beer.demo_experts(   id,first_name ,last_name,good_tipper ,zip_code )
+           values(:rs.id,':rs.first_name' ,':rs.last_name' ,':rs.good_tipper'::boolean $
+```
