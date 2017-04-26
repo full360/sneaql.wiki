@@ -8,4 +8,3 @@ This is where open source product called "SneaQL" offered by Full360 can fill th
 
 Let’s take this use case with the following oracle stored procedure and run  
 via simple to install SneaQL:
-![](https://drive.google.com/file/d/0B957iBcemWUkRFduNlQwYUQ1TGs/view?usp=sharing)
