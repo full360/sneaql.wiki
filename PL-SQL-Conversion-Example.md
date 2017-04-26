@@ -31,3 +31,31 @@ Lets copy these two sql queries into a file ,say demo.sql in a folder say 'Sneaq
 insert into beer.demo_experts(   id,first_name ,last_name,good_tipper ,zip_code )
            values(:rs.id,':rs.first_name' ,':rs.last_name' ,':rs.good_tipper'::boolean $
 ```
+now this first query is to create cursor, so we add the recordset tag just above it:
+/*-recordset rs-*/     
+We are calling our SneaQL recordset (or cursor in PL/SQL) as ‘rs’
+
+next is the query in the cursor loop with the condition for when or when not to insert the record in the demo_experts table.Will add following tag above this query:
+/*- iterate rs include good_tipper = true -*/
+
+Recordset values in the insert would be referred as ‘:rs.field1’. 
+Hence in our use case , it would be ‘:rs.id’ , ‘:rs.first_name’, ’:rs.last_name’ etc...
+
+Unlike PL/SQL , you don’t need to declare all the cursor field variables before hand for referring them later in the loop , SneaQL is very flexible and forgiving in this aspect.
+
+So , include in iteration tag defines what to include and exclude define what to exclude , very simple ...right ? Let’s save the file and exit out.
+
+SNEAQL needs just these three file from us in a folder to tell where and what to perform
+1.demo.sql ( *.sql file , contains your code to run)
+2.sneaql.env ( where to run , database connection info)
+3.sneaql.json(list you all your .sql files in the order you wish) 
+
+We have created our demo.sql.
+Here is how sneaql.env looks like:
+```
+SNEAQL_JDBC_URL=jdbc:redshift://<cluster_name>.<master_node>.<region_name>.redshift.amazonaws.com:5439/<db_name>
+SNEAQL_DB_USER=f360
+SNEAQL_DB_PASS=Password1
+SNEAQL_JDBC_DRIVER_JAR=/<local_jar_path>/RedshiftJDBC42-1.1.17.1017.jar
+SNEAQL_JDBC_DRIVER_CLASS=com.amazon.redshift.jdbc42.Driver
+SNEAQL_COMP = 100000```
