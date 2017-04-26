@@ -87,3 +87,11 @@ I am running SneaQL from the current folder , so I would just type dot.
 You can always run SneaQL from anywhere and specify the path for your files as well.
 
 Let's check the data we needed.
+<img src="https://raw.githubusercontent.com/full360/sneaql/master/Images/sneaql-result-demo.png" alt="PL/SQL Table" width="900">
+
+And here we have the data we needed... all records with zip code starting with number 7 and good_tipper = true.
+
+
+There are only 9 simple Sneaql instruction tags that pretty much take care of all complex procedural logics you can think of.
+
+
