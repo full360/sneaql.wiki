@@ -58,13 +58,14 @@ SNEAQL_DB_USER=f360
 SNEAQL_DB_PASS=Password1
 SNEAQL_JDBC_DRIVER_JAR=/<local_jar_path>/RedshiftJDBC42-1.1.17.1017.jar
 SNEAQL_JDBC_DRIVER_CLASS=com.amazon.redshift.jdbc42.Driver
-SNEAQL_COMP = 100000```
+SNEAQL_COMP = 100000
+```
 
 This is the third and final file 'sneaql.json' that SneaQL needs:
+
 ```
 [
   {"step_number" : 1, "step_file" : "demo.sql" }
 
 ]
-
 ```
