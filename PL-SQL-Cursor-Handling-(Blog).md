@@ -1,5 +1,6 @@
 
-## Oracle PL/SQL Conversion in Redshift -(Cursors)
+## Oracle PL/SQL Conversion in Redshift -(Cursor Handling)
+
 
 Migrating your Oracle data warehouse to Amazon Redshift can substantially improve data load performance, increase scalability, and save costs and of course faster queries , however these are non-procedural queries means with no if then else, iterative logic like looping through recordset in a cursor.
 
