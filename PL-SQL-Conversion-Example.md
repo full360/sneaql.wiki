@@ -15,7 +15,7 @@ via simple to install SneaQL:
 I have migrated an oracle table called demo_user into redshift (viewing in SQL Workbench/J)
 
 
-<img src="https://raw.githubusercontent.com/full360/sneaql/master/Images/oracle-table-blog.png" alt="PL/SQL Table" width="900">
+<img src="https://raw.githubusercontent.com/rmishra-github/Supporting-Images/master/Images/oracle-table-blog.png" alt="PL/SQL Table" width="900">
 
 I wish to move records from here to another table called demo_experts as a result of executing the above oracle stored procedure.
 This stored Procedure creates a cursor to get all records starting with zip code 7,then it loops through each record and moves it into another table called demo_experts only if  good_tipper attribute is true.
