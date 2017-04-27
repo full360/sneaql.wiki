@@ -9,9 +9,11 @@ This is where open source product called "SneaQL" offered by Full360 can fill th
 Let’s take this use case with the following oracle stored procedure and run  
 via simple to install SneaQL:
 
-<img src="https://raw.githubusercontent.com/full360/sneaql/master/Images/3B_DEMO_ORA_SP.png" alt="PL/SQL Proc" width="1100">
+
+<img src="https://raw.githubusercontent.com/rmishra-github/Supporting-Images/master/Images/3B_DEMO_ORA_SP.png" alt="PL/SQL Proc" width="1100">
 
 I have migrated an oracle table called demo_user into redshift (viewing in SQL Workbench/J)
+
 
 <img src="https://raw.githubusercontent.com/full360/sneaql/master/Images/oracle-table-blog.png" alt="PL/SQL Table" width="900">
 
