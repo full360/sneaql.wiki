@@ -43,8 +43,10 @@ next is the query in the cursor loop with the condition for when or when not to 
 
 Recordset values in the insert would be referred as ‘:rs.field1’. 
 Hence in our use case , it would be ‘:rs.id’ , ‘:rs.first_name’, ’:rs.last_name’ etc...
+**You can also cast cursor fields on the fly** like this ... ':rs.field1’::data_type.
+For instance in our use case , we used ':rs.good_tipper'::boolean to change good_tipper cursor field from string to boolean!
 
-Unlike PL/SQL , you don’t need to declare all the cursor field variables before hand for referring them later in the loop , SneaQL is very flexible and forgiving in this aspect.
+Unlike PL/SQL ,**you don’t need to declare all the cursor field variables before hand** for referring them later in the loop , SneaQL is very flexible and forgiving in this aspect.
 
 So , include in iteration tag defines what to include and exclude define what to exclude , very simple ...right ? Let’s save the file and exit out.
 
