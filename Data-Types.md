@@ -1,6 +1,6 @@
 #### Boolean
 
-As of 0.0.14, SneaQL supports boolean values. You can specify a boolean literal using `true` or `false` as show below:
+As of 0.0.13, SneaQL supports boolean values. You can specify a boolean literal using `true` or `false` as show below:
 
 ```
 /*-assign varname true-*/
@@ -28,7 +28,7 @@ Note that one of the comparators must be a boolean value. The following example 
 
 #### Dates and Timestamps
 
-As of 0.0.15, SneaQL supports dates and timestamps for comparison.  
+As of 0.0.14, SneaQL supports dates and timestamps for comparison.  
 
 ```
 /*-assign_result sysdate-*/
