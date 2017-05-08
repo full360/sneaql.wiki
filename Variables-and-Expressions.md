@@ -58,8 +58,3 @@ Several commands take action based upon the result of a comparison between two e
 
 * Expressions are evaluated for their values immediately before the comparison
 * Values are converted to the appropriate data type before comparison.
-* Comparison will convert data types with the following logic applied in the order shown before the actual comparison takes place...
-
-     if data types match... do not convert
-     if either one of the data types is a float, convert both to float
-     if either one of the data types is an integer, convert both to integer
