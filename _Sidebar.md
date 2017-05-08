@@ -21,6 +21,8 @@
 
 [[Variables and Expressions]]
 
+* [[Data Types]]
+
 [[Transforms]]
 
 [[Recordsets]]
