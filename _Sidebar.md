@@ -18,6 +18,7 @@
 * [[exit_step_if]]
 * [[recordset]]
 * [[iterate]]
+* [[on_error]]
 
 [[Variables and Expressions]]
 
