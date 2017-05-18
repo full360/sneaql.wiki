@@ -30,4 +30,8 @@ create table sneaql(a string);
 --or
 /*-on_error execute-*/
 create table if not exists sneaql(a varchar(100));
+
+/*-execute-*/
+--moving forward amicably
+update aviary set bird='turkey';
 ```
