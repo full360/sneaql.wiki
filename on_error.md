@@ -31,7 +31,7 @@ where id = :rs.id;
 
 /*-on_error continue-*/ -- error will be ignored
 --or
-/*-on_error exit_step-*/ step will be exited, next step will execute
+/*-on_error exit_step-*/ --step will be exited, next step will execute
 --or
 /*-on_error execute-*/
 --logs the error
