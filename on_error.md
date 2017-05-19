@@ -18,19 +18,25 @@ if an error is raised by the previous command tag, the action parameter will spe
 
 on_error will only handle errors from the previous command, *in the same step*. can not handle an error from the current step with an on_error command in the beginning of the next step.
 
+if you are handling an error thrown by an [[iterate]] step, you can reference the fields in the record that raised the error using the syntax `:last_iterated_record.field_name`. by accessing this record, you can log the failure into your database.
+
 **examples:**
 
 ```sql
-/*-execute-*/
---raises an error because string is not a SQL data type
-create table sneaql(a string);
+/*-iterate rs-*/
+--runs an update for each record in the rs recordset
+update table1 
+set value =':rs.foo' 
+where id = :rs.id;
 
 /*-on_error continue-*/ -- error will be ignored
 --or
 /*-on_error exit_step-*/ step will be exited, next step will execute
 --or
 /*-on_error execute-*/
-create table if not exists sneaql(a varchar(100));
+--logs the error
+insert into failure_table values(:last_iterated_record.id, ':last_iterated_record.foo');
+commit;
 
 /*-execute-*/
 --moving forward amicably
