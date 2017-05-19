@@ -28,7 +28,7 @@
 
 [[Recordsets]]
 
-* Configuration
+Configuration
 
   * [[sneaql.json]]
   * [[sneaql.env]]
