@@ -16,6 +16,7 @@ if an error is raised by the previous command tag, the action parameter will spe
 * exit_step - the current step will be exited (much like the [[exit_step_if]] command tag).
 * execute - the SQL statement following the tag will be executed. note that this will only happen in the event of an error.
 
+on_error will only handle errors from the previous command, *in the same step*. can not handle an error from the current step with an on_error command in the beginning of the next step.
 
 **examples:**
 
