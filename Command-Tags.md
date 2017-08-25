@@ -36,4 +36,4 @@ Some command tags allow for multiple SQL statements to follow:
 * [[execute_if]]
 * [[iterate]]
 
-Note that the last_statement_rows_affected variable will be set based upon the last statement.
+Note that the last_statement_rows_affected variable will be set based upon the last statement. This feature is also subject to the behavior of the underlying JDBC driver. Executing multiple statements with one tag has only been successfully tested in Amazon Redshift.
