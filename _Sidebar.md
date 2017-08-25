@@ -17,6 +17,7 @@
 * [[exit_if]]
 * [[exit_step_if]]
 * [[recordset]]
+* [[remove_recordset]]
 * [[iterate]]
 * [[on_error]]
 
