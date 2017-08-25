@@ -11,7 +11,7 @@ removes a recordset that has been previously stored by another command. this may
 **behavior:**
 
 * recordset is completely removed
-* future references to this recordset will fail
+* future references to this recordset will raise an error
 
 **examples:**
 
